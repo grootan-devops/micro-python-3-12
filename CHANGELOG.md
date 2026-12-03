@@ -7,6 +7,14 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.3] - 2026-12-03
+
+### Fixed
+
+- `ci_image_test.sh` reads the expected Python version from `buildah.sh` instead of a
+  hard-coded value, so a version bump (such as a Renovate update) is smoke-tested as built
+  rather than failing on the old version.
+
 ## [1.2.2] - 2026-12-03
 
 ### Fixed
