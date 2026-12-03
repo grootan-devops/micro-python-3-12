@@ -7,6 +7,13 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-03
+
+### Changed
+
+- Updated [`grootan-devops/micro-root`](https://github.com/grootan-devops/micro-root) from [`1.0.0` to `1.2.2`](https://github.com/grootan-devops/micro-root/releases/tag/1.2.2)
+- Updated [`python/cpython`](https://github.com/python/cpython) from [`3.12.14` to `3.12.16`](https://github.com/python/cpython/releases/tag/3.12.16)
+
 ## [1.2.3] - 2026-12-03
 
 ### Fixed
