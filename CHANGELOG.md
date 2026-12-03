@@ -7,6 +7,13 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-03
+
+### Fixed
+
+- Pinned the Python Renovate annotation to the `3.12.x` series this image is named after, so
+  Renovate only proposes 3.12 updates instead of the newest upstream release (such as 3.15).
+
 ## [1.2.1] - 2026-10-22
 
 ### Changed

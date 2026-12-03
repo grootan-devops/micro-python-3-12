@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-# renovate: datasource=github-tags depName=python/cpython extractVersion=^v?(?<version>.+)$
+# renovate: datasource=github-tags depName=python/cpython extractVersion=^v(?<version>3\.12\.\d+)$
 PYTHON_VERSION="3.12.14"
 PYTHON_HOME="/usr/local"
 PYTHON_SRC="/tmp/cpython"
